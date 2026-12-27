@@ -13,7 +13,7 @@ It wraps the official Firebase CLI (`firebase appdistribution:distribute`) and a
 
 ```yaml
 - name: Distribute to Firebase App Distribution
-  uses: crianpiro/distribute_to_firebase@v1
+  uses: crianpiro/distribute_to_firebase@v2
   with:
     artifact: ./app/build/outputs/apk/debug/app-debug.apk
     app-id: ${{ secrets.FIREBASE_APP_ID }}
@@ -27,7 +27,7 @@ It wraps the official Firebase CLI (`firebase appdistribution:distribute`) and a
 ```yaml
 - name: Distribute to Firebase App Distribution
   id: distribute
-  uses: crianpiro/distribute_to_firebase@v1
+  uses: crianpiro/distribute_to_firebase@v2
   with:
     artifact: ./build/app.aab
     app-id: ${{ secrets.FIREBASE_APP_ID }}
@@ -41,7 +41,7 @@ It wraps the official Firebase CLI (`firebase appdistribution:distribute`) and a
 ### Using a credentials file instead of inline contents
 
 ```yaml
-- uses: crianpiro/distribute_to_firebase@v1
+- uses: crianpiro/distribute_to_firebase@v2
   with:
     artifact: ./build/app.ipa
     app-id: ${{ secrets.FIREBASE_APP_ID }}
@@ -103,7 +103,7 @@ jobs:
       # ... build your app and produce the artifact ...
 
       - name: Distribute to Firebase App Distribution
-        uses: crianpiro/distribute_to_firebase@v1
+        uses: crianpiro/distribute_to_firebase@v2
         with:
           artifact: ./app/build/outputs/apk/debug/app-debug.apk
           app-id: ${{ secrets.FIREBASE_APP_ID }}
